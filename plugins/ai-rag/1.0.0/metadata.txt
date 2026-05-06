@@ -1,0 +1,5 @@
+Plugin Name: ai-rag
+Size: 5568085 bytes
+Last Modified: 2025-07-02T21:14:48
+Created: 2026-05-06T18:36:39.559529
+MD5: c9e241d7f06df952da6657e89d58afe1

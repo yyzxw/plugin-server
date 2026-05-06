@@ -1,0 +1,5 @@
+Plugin Name: opa
+Size: 5636065 bytes
+Last Modified: 2025-07-15T19:33:58
+Created: 2026-05-06T18:37:15.595876
+MD5: f5d22b8a5c02cfdd4b38b1f55769911e

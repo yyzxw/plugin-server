@@ -1,0 +1,5 @@
+Plugin Name: oauth
+Size: 888430 bytes
+Last Modified: 2026-05-06T18:37:14.400914
+Created: 2026-05-06T18:37:14.408715
+MD5: f534fc6f4aa680ef3139fda0e18bfe5c

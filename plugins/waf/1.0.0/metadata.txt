@@ -1,0 +1,5 @@
+Plugin Name: waf
+Size: 15649845 bytes
+Last Modified: 2025-07-03T09:42:49
+Created: 2026-05-06T18:37:39.538503
+MD5: 975800ab7484325b3a20275d3b4fd124

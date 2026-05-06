@@ -1,0 +1,5 @@
+Plugin Name: ai-prompt-template
+Size: 5415613 bytes
+Last Modified: 2025-07-02T21:13:07
+Created: 2026-05-06T18:36:38.343215
+MD5: 7c2e609fa4487134e8bbb388cc92fe76

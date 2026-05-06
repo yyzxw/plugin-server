@@ -1,0 +1,5 @@
+Plugin Name: cache-control
+Size: 5419339 bytes
+Last Modified: 2025-07-02T21:19:28
+Created: 2026-05-06T18:37:19.338467
+MD5: db8e7dc23d0cfab7149eb9775e97bc44

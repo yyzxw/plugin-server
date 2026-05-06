@@ -1,0 +1,5 @@
+Plugin Name: basic-auth
+Size: 465749 bytes
+Last Modified: 2026-05-06T18:37:07.876935
+Created: 2026-05-06T18:37:07.887729
+MD5: 441befd246db494008959f864bccfeb1

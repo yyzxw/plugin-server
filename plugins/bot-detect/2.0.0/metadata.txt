@@ -1,0 +1,5 @@
+Plugin Name: bot-detect
+Size: 852980 bytes
+Last Modified: 2026-05-06T18:37:38.629599
+Created: 2026-05-06T18:37:38.632508
+MD5: b9282e59c925a35fc716c260d87376af

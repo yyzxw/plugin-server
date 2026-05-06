@@ -1,0 +1,5 @@
+Plugin Name: cors
+Size: 6009681 bytes
+Last Modified: 2025-07-02T21:21:31
+Created: 2026-05-06T18:37:41.850936
+MD5: 220961c94bfa4e4b340d950b25a65d4b

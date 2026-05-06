@@ -1,0 +1,5 @@
+Plugin Name: ai-agent
+Size: 6552910 bytes
+Last Modified: 2025-06-30T16:51:05
+Created: 2026-05-06T18:36:54.555830
+MD5: 91a3d71352a5312065002951b9781ef4

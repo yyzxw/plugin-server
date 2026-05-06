@@ -1,0 +1,5 @@
+Plugin Name: key-auth
+Size: 492429 bytes
+Last Modified: 2026-05-06T18:37:09.283307
+Created: 2026-05-06T18:37:09.297457
+MD5: 6bf9d63584c11d516a0bba359589c0d7

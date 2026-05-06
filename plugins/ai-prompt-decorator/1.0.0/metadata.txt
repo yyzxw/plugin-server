@@ -1,0 +1,5 @@
+Plugin Name: ai-prompt-decorator
+Size: 5501074 bytes
+Last Modified: 2025-07-02T21:12:35
+Created: 2026-05-06T18:36:37.009192
+MD5: 2a65b5728de595eefefa6d82c4c2319c

@@ -1,0 +1,5 @@
+Plugin Name: jwt-auth
+Size: 2974115 bytes
+Last Modified: 2026-05-06T18:37:11.151496
+Created: 2026-05-06T18:37:11.156347
+MD5: e63d8398575f955c2ae6034cbb4c9880

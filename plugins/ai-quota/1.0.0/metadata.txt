@@ -1,0 +1,5 @@
+Plugin Name: ai-quota
+Size: 5705967 bytes
+Last Modified: 2025-07-15T19:28:00
+Created: 2026-05-06T18:36:53.385066
+MD5: 10cfd99d904aafd806513127911fa1ea

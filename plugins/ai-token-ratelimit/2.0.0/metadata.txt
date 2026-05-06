@@ -1,0 +1,5 @@
+Plugin Name: ai-token-ratelimit
+Size: 6396847 bytes
+Last Modified: 2025-11-03T15:43:27
+Created: 2026-05-06T18:36:46.140981
+MD5: eb290bb8eb4c60d43f3b4c24e2e2f887

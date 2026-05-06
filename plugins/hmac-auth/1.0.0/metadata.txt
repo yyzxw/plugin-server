@@ -1,0 +1,5 @@
+Plugin Name: hmac-auth
+Size: 845466 bytes
+Last Modified: 2026-05-06T18:37:12.302838
+Created: 2026-05-06T18:37:12.313074
+MD5: ba2cb0001f12fda4a22356b2b70ec16e

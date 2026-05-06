@@ -1,0 +1,5 @@
+Plugin Name: ip-restriction
+Size: 5521634 bytes
+Last Modified: 2025-08-21T09:48:49
+Created: 2026-05-06T18:37:35.018435
+MD5: a8645346c385a7588cbf0bb593a84565

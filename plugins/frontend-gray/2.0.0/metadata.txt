@@ -1,0 +1,5 @@
+Plugin Name: frontend-gray
+Size: 6131546 bytes
+Last Modified: 2025-07-02T21:23:58
+Created: 2026-05-06T18:37:29.956847
+MD5: fcf45f0324f87872c1dd9068378e5929

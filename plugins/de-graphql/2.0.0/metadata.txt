@@ -1,0 +1,5 @@
+Plugin Name: de-graphql
+Size: 6039944 bytes
+Last Modified: 2025-07-02T21:22:47
+Created: 2026-05-06T18:37:20.883767
+MD5: b8b727606de94438176e9d7fa5754984

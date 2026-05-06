@@ -1,0 +1,5 @@
+Plugin Name: key-rate-limit
+Size: 408918 bytes
+Last Modified: 2026-05-06T18:37:31.660020
+Created: 2026-05-06T18:37:31.665974
+MD5: 22bc85e24a526926c864ba24b5d59b96

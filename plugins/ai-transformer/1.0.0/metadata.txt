@@ -1,0 +1,5 @@
+Plugin Name: ai-transformer
+Size: 5636545 bytes
+Last Modified: 2025-07-02T21:17:14
+Created: 2026-05-06T18:36:46.768089
+MD5: 7170c24e1873ff7ccace3b29637f88d5

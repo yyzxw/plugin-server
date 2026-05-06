@@ -1,0 +1,5 @@
+Plugin Name: mcp-server
+Size: 15665316 bytes
+Last Modified: 2026-01-15T20:36:29
+Created: 2026-05-06T18:37:06.272887
+MD5: 4456f01382f2d3dff1380075819730a4

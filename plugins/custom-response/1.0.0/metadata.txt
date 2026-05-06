@@ -1,0 +1,5 @@
+Plugin Name: custom-response
+Size: 351627 bytes
+Last Modified: 2026-05-06T18:37:16.723953
+Created: 2026-05-06T18:37:16.733304
+MD5: 2f2028197b0ae6f2c009b2d0e01e9716

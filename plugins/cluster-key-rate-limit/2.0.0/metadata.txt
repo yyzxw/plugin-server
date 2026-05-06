@@ -1,0 +1,5 @@
+Plugin Name: cluster-key-rate-limit
+Size: 6327289 bytes
+Last Modified: 2025-11-03T15:44:00
+Created: 2026-05-06T18:37:33.564021
+MD5: 19edefc6e33db12125747698e133b887

@@ -1,0 +1,5 @@
+Plugin Name: model-router
+Size: 6209919 bytes
+Last Modified: 2026-01-31T23:51:44
+Created: 2026-05-06T18:37:03.570944
+MD5: cff57eeee66fa80e121c5752e39ee1e2

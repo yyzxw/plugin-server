@@ -1,0 +1,5 @@
+Plugin Name: ai-security-guard
+Size: 5824302 bytes
+Last Modified: 2025-08-21T09:48:31
+Created: 2026-05-06T18:36:43.118350
+MD5: 8d69674be6a5a51a1ad2ceec319eb22e

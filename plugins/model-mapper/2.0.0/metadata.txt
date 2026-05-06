@@ -1,0 +1,5 @@
+Plugin Name: model-mapper
+Size: 5594187 bytes
+Last Modified: 2026-01-28T10:54:56
+Created: 2026-05-06T18:37:04.886127
+MD5: 84b0b81bd77dc93602ea22952c89b9e0

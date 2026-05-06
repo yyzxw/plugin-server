@@ -1,0 +1,5 @@
+Plugin Name: ai-json-resp
+Size: 6542423 bytes
+Last Modified: 2025-07-02T21:11:10
+Created: 2026-05-06T18:37:00.442410
+MD5: 7d40c8dc487ab4de8bb63217ebc3c4bf

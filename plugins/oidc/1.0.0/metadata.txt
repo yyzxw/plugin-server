@@ -1,0 +1,5 @@
+Plugin Name: oidc
+Size: 9359113 bytes
+Last Modified: 2025-07-03T08:44:30
+Created: 2026-05-06T18:37:09.982009
+MD5: a8af03b33315f601968b1145ba2615da

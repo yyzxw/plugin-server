@@ -1,0 +1,5 @@
+Plugin Name: ai-search
+Size: 7896600 bytes
+Last Modified: 2025-07-03T10:15:53
+Created: 2026-05-06T18:36:40.942348
+MD5: d41e45c1b66a91c779558b59a4a073e2

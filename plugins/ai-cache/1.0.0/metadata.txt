@@ -1,0 +1,5 @@
+Plugin Name: ai-cache
+Size: 6270305 bytes
+Last Modified: 2025-11-03T15:09:40
+Created: 2026-05-06T18:36:48.034984
+MD5: 15f41b66c58369067c6412741491941a

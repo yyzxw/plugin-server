@@ -1,0 +1,5 @@
+Plugin Name: ext-auth
+Size: 6120128 bytes
+Last Modified: 2025-07-02T21:23:24
+Created: 2026-05-06T18:37:13.768882
+MD5: e6f5b458aa02e861db9cd49250fdabfa

@@ -1,0 +1,5 @@
+Plugin Name: ai-intent
+Size: 5588523 bytes
+Last Modified: 2025-07-02T21:10:31
+Created: 2026-05-06T18:36:52.775544
+MD5: f1e7093a2cdc74b8dab9f8d0efeae170
